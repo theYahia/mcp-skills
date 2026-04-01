@@ -4,6 +4,15 @@
 
 Each skill is a `.md` file with YAML frontmatter and step-by-step instructions that reference **real tool names** from actual MCP servers. Drop a skill into your AI assistant's context and it knows exactly which tools to call.
 
+> **🔧 MCP Servers:** These skills use servers from [@theyahia/russian-mcp](https://github.com/theYahia/russian-mcp) — 114 servers for 22+ countries
+
+## What are Skills?
+
+**Servers** = tools (create_payment, search_vacancies, calculate_tariff)  
+**Skills** = ready-to-use scenarios that combine tools into workflows
+
+Example: "Полный цикл e-com заказа" skill uses 4 servers (МойСклад + СДЭК + ЮKassa + SMS.ru) to process an order from start to payment in one prompt.
+
 ## Skill Catalog
 
 ### E-commerce (6)
