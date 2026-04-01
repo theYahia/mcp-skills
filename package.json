@@ -1,0 +1,9 @@
+{
+  "name": "@theyahia/mcp-skills",
+  "version": "1.0.0",
+  "description": "40+ AI skills for @theyahia MCP servers — ready-to-use workflows for e-commerce, payments, HR, marketing, logistics",
+  "keywords": ["mcp", "skills", "ai", "automation", "russian-api", "workflow"],
+  "license": "MIT",
+  "author": "theYahia",
+  "repository": "https://github.com/theYahia/mcp-skills"
+}
