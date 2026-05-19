@@ -1,10 +1,28 @@
 # @theyahia/mcp-skills
 
+> 🎯 Skills library for **[WWmcp — Emerging Markets MCP](https://github.com/theYahia/WWmcp)** (114 servers) — pre-built AI workflows combining multiple MCP servers for e-commerce, payments, HR, marketing.
+
 40+ AI skills for [@theyahia](https://github.com/theYahia) MCP servers -- ready-to-use workflows for e-commerce, payments, HR, marketing, logistics, and more.
 
 Each skill is a `.md` file with YAML frontmatter and step-by-step instructions that reference **real tool names** from actual MCP servers. Drop a skill into your AI assistant's context and it knows exactly which tools to call.
 
 > **🔧 MCP Servers:** These skills use servers from [@theyahia/russian-mcp](https://github.com/theYahia/russian-mcp) — 114 servers for 22+ countries
+
+## 🌟 Top 5 skills
+
+1. **order-payment-delivery** ([`ecommerce/`](ecommerce/order-payment-delivery.md)) — МойСклад stock → ЮKassa payment → СДЭК shipping → SMS.ru notify (4 servers, "45 мин → 90 сек")
+2. **seo-audit** ([`marketing/`](marketing/seo-audit.md)) — Yandex.Webmaster indexing + Yandex.Metrika traffic → SEO recommendations
+3. **counterparty-check** ([`finance/`](finance/counterparty-check.md)) — DaData ИНН lookup + Контур.Фокус risk profile in one prompt
+4. **hr-pipeline** ([`hr/`](hr/hr-pipeline.md)) — Vacancy posting + candidate screening + salary benchmarks
+5. **client-360** ([`comms/`](comms/client-360.md)) — CRM + email + omnichannel notify, one unified client view
+
+*(See category directories below for all 40 workflows.)*
+
+## 🚀 Demo
+
+> "Run the **order-payment-delivery** skill: pull yesterday's МойСклад orders for shop `X`, charge each via ЮKassa, dispatch via СДЭК, SMS the buyer."
+
+The skill orchestrates 4 WWmcp servers (МойСклад + ЮKassa + СДЭК + SMS.ru) in one prompt.
 
 ## What are Skills?
 
@@ -115,3 +133,7 @@ All skills reference tools from published `@theyahia` MCP servers:
 ## License
 
 MIT
+
+---
+
+⭐ **Star if you ship AI workflows with WWmcp** — helps other devs find the skills library.
