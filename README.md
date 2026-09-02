@@ -4,7 +4,7 @@
 
 Each skill is a `.md` file with YAML frontmatter and step-by-step instructions that reference **real tool names** from actual MCP servers. Drop a skill into your AI assistant's context and it knows exactly which tools to call.
 
-> **🔧 MCP Servers:** These skills use servers from [@theyahia/russian-mcp](https://github.com/theYahia/russian-mcp) — 114 servers for 22+ countries
+> **🔧 MCP Servers:** These skills use servers from [WWmcp](https://github.com/theYahia/WWmcp) — 46 servers for 22+ countries
 
 ## What are Skills?
 
@@ -115,3 +115,7 @@ All skills reference tools from published `@theyahia` MCP servers:
 ## License
 
 MIT
+
+---
+
+Часть [WWmcp](https://github.com/theYahia/WWmcp) · Telegram: [@vhodvai](https://t.me/vhodvai)
